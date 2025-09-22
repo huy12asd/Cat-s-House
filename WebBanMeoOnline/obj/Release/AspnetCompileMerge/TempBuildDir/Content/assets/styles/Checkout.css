@@ -1,0 +1,66 @@
+﻿@charset "utf-8";
+.product_section_container {
+	padding: 20px;
+}
+
+.breadcrumbs {
+	margin-bottom: 20px;
+}
+
+.from-group {
+	margin-bottom: 15px;
+}
+
+h1 {
+	margin-bottom: 10px;
+}
+
+h3 {
+	margin-top: 20px;
+	margin-bottom: 15px;
+}
+
+.btn-success {
+	background-color: #28a745; /* Màu xanh lá cây */
+	border-color: #28a745;
+	padding: 10px 20px;
+	font-size: 16px;
+	transition: background-color 0.3s ease;
+}
+
+	.btn-success:hover {
+		background-color: #218838; /* Màu xanh đậm hơn khi hover */
+		border-color: #1e7e34;
+	}
+
+.form-control {
+	border: 1px solid #ced4da;
+	border-radius: 0.25rem;
+	padding: 10px;
+	transition: border-color 0.3s ease;
+}
+
+	.form-control:focus {
+		border-color: #80bdff;
+		box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, .25);
+	}
+
+.col-md-8 {
+	background-color: #f8f9fa; /* Màu nền sáng */
+	padding: 20px;
+	border-radius: 5px;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.col-md-3 {
+	background-color: #ffffff; /* Màu nền trắng */
+	padding: 20px;
+	border-radius: 5px;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h1, h3 {
+	color: #333; /* Màu chữ tối */
+	font-weight: bold;
+}
+

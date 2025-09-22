@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|f:\\web n\u00E2ng cao\\webbanmeoonline\\webbanmeoonline\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|solutionrelative:webbanmeoonline\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|f:\\web n\u00E2ng cao\\webbanmeoonline\\webbanmeoonline\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|solutionrelative:webbanmeoonline\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|f:\\web n\u00E2ng cao\\webbanmeoonline\\webbanmeoonline\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|solutionrelative:webbanmeoonline\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|f:\\web n\u00E2ng cao\\webbanmeoonline\\webbanmeoonline\\areas\\admin\\views\\order\\partial_sanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|solutionrelative:webbanmeoonline\\areas\\admin\\views\\order\\partial_sanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|f:\\web n\u00E2ng cao\\webbanmeoonline\\webbanmeoonline\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A49A92-0826-4FD3-A5A8-C2DDCC626C67}|WebBanMeoOnline\\WebBanMeoOnline.csproj|solutionrelative:webbanmeoonline\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebBanMeoOnline\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebBanMeoOnline\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T06:47:54.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Partial_SanPham.cshtml",
+              "DocumentMoniker": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Areas\\Admin\\Views\\Order\\Partial_SanPham.cshtml",
+              "RelativeDocumentMoniker": "WebBanMeoOnline\\Areas\\Admin\\Views\\Order\\Partial_SanPham.cshtml",
+              "ToolTip": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Areas\\Admin\\Views\\Order\\Partial_SanPham.cshtml",
+              "RelativeToolTip": "WebBanMeoOnline\\Areas\\Admin\\Views\\Order\\Partial_SanPham.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-23T06:23:10.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebBanMeoOnline\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ToolTip": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "WebBanMeoOnline\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-23T06:22:00.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "WebBanMeoOnline\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ToolTip": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "WebBanMeoOnline\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T06:21:40.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "WebBanMeoOnline\\Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "F:\\web n\u00E2ng cao\\WebBanMeoOnline\\WebBanMeoOnline\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "WebBanMeoOnline\\Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-23T06:07:06.214Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

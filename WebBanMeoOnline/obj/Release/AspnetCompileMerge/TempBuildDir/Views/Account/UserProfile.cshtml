@@ -1,0 +1,80 @@
+﻿@model WebBanMeoOnline.Models.ApplicationUser
+
+@{
+    ViewBag.Title = "Thông tin cá nhân";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link rel="stylesheet" type="text/css" href="~/Content/assets/styles/main_styles.css">
+
+<div class="container product_section_container mt-5">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="my-4">Thông tin cá nhân</h2>
+            <div class="card p-4 shadow-sm rounded mt-5">
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label><strong>Họ tên:</strong></label>
+                        <p>@Model.Fullname</p> <!-- Hiển thị tên đầy đủ -->
+                    </div>
+                    <div class="col-md-6">
+                        <label><strong>Email:</strong></label>
+                        <p>@Model.Email</p>
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label><strong>Số điện thoại:</strong></label>
+                        <p>@Model.Phone</p> <!-- Hiển thị số điện thoại -->
+                    </div>
+                    <div class="col-md-6">
+                        <label><strong>Ngày sinh:</strong></label>
+                        <p>@(Model.Date?.ToString("dd/MM/yyyy"))</p> <!-- Hiển thị ngày sinh -->
+                    </div>
+                    <div class="col-md-6">
+                        <label><strong>Địa chỉ:</strong></label>
+                        <p>@Model.Address</p> <!-- Hiển thị địa chỉ -->
+                    </div>
+                </div>
+                <div class="text-end mt-4">
+                    <a href="@Url.Action("EditProfile", "Account")" class="btn btn-primary">
+                        Chỉnh sửa
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-12">
+
+                @Html.Action("LichSuDonHang", "Review")
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .profile-card {
+        background: #fff;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .profile-label {
+        font-weight: bold;
+        color: #555;
+    }
+
+    .profile-value {
+        font-size: 16px;
+        color: #333;
+        margin-top: 5px;
+    }
+
+    .profile-row {
+        margin-bottom: 20px;
+    }
+
+    .btn-edit-profile {
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 8px;
+    }
+</style>

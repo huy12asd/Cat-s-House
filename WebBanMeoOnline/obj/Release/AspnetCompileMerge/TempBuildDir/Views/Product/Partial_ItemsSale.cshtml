@@ -1,0 +1,46 @@
+﻿@model IEnumerable<WebBanMeoOnline.Models.EF.Product>
+@if (Model != null && Model.Any())
+{
+    foreach (var item in Model)
+    {
+
+        var strImge = " ";
+        var img = item.ProductImage.FirstOrDefault(x => x.IsDefault);
+        if (img != null)
+        {
+            strImge = img.Image;
+        }
+        
+
+        <div class="owl-item product_slider_item">
+            <div class="product-item">
+                <div class="product discount">
+                    <div class="product_image">
+                        <img src="@strImge" alt="@item.Alias">
+                    </div>
+                    <div class="favorite favorite_left"></div>
+                    @if (@item.PriceSale > 0)
+                    {
+                        <div class="product_bubble product_bubble_right product_bubble_red d-flex flex-column align-items-center"><span>sale</span></div>
+                    }
+                    else
+                    {
+                        <div class="product_bubble product_bubble_left product_bubble_green d-flex flex-column align-items-center"><span>new</span></div>
+                    }
+                    <div class="product_info">
+                        <h6 class="product_name"><a href="/chi-tiet/@item.Alias">@item.Title</a></h6>
+                        @if (item.PriceSale > 0)
+                        {
+                            <div class="product_price">@item.Price.ToString("N0")₫<span>@item.PriceSale.ToString("N0")₫</span></div>
+                        }
+
+                    </div>
+
+                </div>
+                <div class="red_button add_to_cart_button"><a href="#" class="btnAddToCart " data-id=" @item.Id">add to cart</a></div>
+            </div>
+        </div>
+
+  
+    }
+}

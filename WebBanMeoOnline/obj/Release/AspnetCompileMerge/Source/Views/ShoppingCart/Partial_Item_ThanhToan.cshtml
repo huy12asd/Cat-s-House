@@ -1,0 +1,36 @@
+﻿@model IEnumerable<WebBanMeoOnline.Models.ShoppingCartItem>
+
+@if (Model != null && Model.Any())
+{
+    <text>
+        <h3 style="margin-bottom: 20px;">Giỏ hàng <span style="float:right;position:relative "><small class="checkout_items"> @Model.Count()</small></span></h3>
+    </text>
+
+    var tongtien = decimal.Zero;
+    <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
+        <thead>
+            <tr style="border-bottom: 1px solid #ccc;">
+                <th style="text-align: left; padding: 8px;">Tên sản phẩm</th>
+                <th style="text-align: right; padding: 8px;">Giá</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                tongtien += item.TotalPrice;
+                <tr>
+                    <td style="padding: 8px; border-bottom: 1px solid #eee;">@item.ProductName</td>
+                    <td style="padding: 8px; text-align: right; border-bottom: 1px solid #eee;">@item.Price</td>
+                </tr>
+            }
+            <tr style="font-weight: bold;">
+                <td style="padding: 8px;">Tổng tiền</td>
+                <td style="padding: 8px; text-align: right;">@tongtien</td>
+            </tr>
+        </tbody>
+    </table>
+}
+else
+{
+    <p>Giỏ hàng trống.</p>
+}

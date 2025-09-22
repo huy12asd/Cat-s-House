@@ -1,0 +1,79 @@
+﻿@model WebBanMeoOnline.Models.ApplicationUser
+
+@{
+    ViewBag.Title = "Chỉnh sửa thông tin cá nhân";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link rel="stylesheet" type="text/css" href="~/Content/assets/styles/main_styles.css">
+<div class="container product_section_container mt-5">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="my-4">Chỉnh sửa thông tin cá nhân</h2>
+            <div class="card p-4 shadow-sm rounded mt-5">
+                @using (Html.BeginForm("EditProfile", "Account", FormMethod.Post))
+                {
+                    @Html.AntiForgeryToken()
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label for="Fullname"><strong>Họ tên:</strong></label>
+                            @Html.TextBoxFor(model => model.Fullname, new { @class = "form-control", id = "Fullname" })
+                        </div>
+                        <div class="col-md-6">
+                            <label for="Email"><strong>Email:</strong></label>
+                            @Html.TextBoxFor(model => model.Email, new { @class = "form-control", id = "Email" })
+                        </div>
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label for="PhoneNumber"><strong>Số điện thoại:</strong></label>
+                            @Html.TextBoxFor(model => model.Phone, new { @class = "form-control", id = "PhoneNumber" })
+                        </div>
+                        <div class="col-md-6">
+                            <label for="Date"><strong>Ngày sinh:</strong></label>
+                            @Html.TextBoxFor(model => model.Date, new { @class = "form-control", id = "Date", type = "date" })
+                        </div>
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label for="Address"><strong>Địa chỉ:</strong></label>
+                            @Html.TextBoxFor(model => model.Address, new { @class = "form-control", id = "Address" })
+                        </div>
+                    </div>
+                    <div class="text-end">
+                        <button type="submit" class="btn btn-primary">Cập nhật</button>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .profile-card {
+        background: #fff;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .profile-label {
+        font-weight: bold;
+        color: #555;
+    }
+
+    .profile-value {
+        font-size: 16px;
+        color: #333;
+        margin-top: 5px;
+    }
+
+    .profile-row {
+        margin-bottom: 20px;
+    }
+
+    .btn-edit-profile {
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 8px;
+    }
+</style>
